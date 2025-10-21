@@ -1,0 +1,125 @@
+body {
+  background: black;
+  margin: 0;
+  height: 100vh;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: inherit;
+}
+.nav {
+  margin-bottom: 50px;
+}
+
+.container {
+  margin-top: 20px;
+}
+.container h1 {
+  color: gray;
+  font-size: 48px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  font-weight: normal;
+  font-stretch: normal;
+  font-family: "Playfair Display", serif;
+  text-transform: uppercase;
+}
+.container h1:hover {
+  color: red;
+}
+.line {
+  width: 90%;
+  opacity: 0.3;
+}
+.container p {
+  font-size: 0.9rem;
+  color: #757373;
+  letter-spacing: 6.5px;
+}
+.menu {
+  background-color: black;
+  color: #fff;
+  margin-top: 10px;
+  border: 0;
+  cursor: pointer;
+  padding: 17px;
+  font-weight: 400;
+  line-height: 1;
+  font-size: 1rem;
+}
+.menu:hover {
+  color: red;
+}
+.entry-title h1 {
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  font-size: 50px;
+  color: white;
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+.image {
+  width: 880px;
+}
+.Head2 {
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  font-size: 25px;
+  color: white;
+  margin-top: 20px;
+}
+.paragraph {
+  text-align: left;
+  box-sizing: border-box;
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  width: 1200px;
+  color: rgb(122, 122, 122);
+  line-height: 31.5px;
+  overflow-wrap: break-word;
+  text-size-adjust: 100%;
+  margin-left: 180px;
+}
+.link {
+  color: #db4f3d;
+}
+.link:hover {
+  color: rgb(255, 255, 255);
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin-left: 220px;
+  margin-right: 220px;
+  margin-top: 50px;
+}
+.picture1 img {
+  width: 227px;
+}
+.picture2 img {
+  width: 287px;
+}
+.picture3 img {
+  width: 275px;
+}
+.enddiv {
+  margin-top: 200px;
+  padding-bottom: 30px;
+}
+.link{
+  color: #ffffff;
+  transition: ease;
+  text-decoration: none;
+}
+.link:hover{
+  color: #db4f3d;
+  transition-duration: 500ms;
+  text-decoration: underline;
+}
+.end {
+  margin-bottom: 10px;
+  color: rgb(122, 122, 122);
+  font-family: "Playfair Display", serif;
+}
